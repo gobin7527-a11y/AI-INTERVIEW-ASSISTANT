@@ -9,7 +9,7 @@ client=Groq(api_key=key)
 prompt="generate 5 interview question for the role of "+role
 if st.button("generate response"):
      response=client.chat.completions.create(
-     model="openai-gpt-oss-120b",
+     model="openai/gpt-oss-120b",
      messages=[{
         "role":"system",
         "content":"you are a 10 years experienced technical interviewer"
