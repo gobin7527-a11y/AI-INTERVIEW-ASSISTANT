@@ -56,8 +56,7 @@ with st.sidebar:
     model_option = st.radio(
         "Choose Model",
         [
-            "OPEN_AI_1",
-            "OPEN_AI_2",
+            "OPEN_AI",
             "QWEN_AI"
         ],
         label_visibility="collapsed"
