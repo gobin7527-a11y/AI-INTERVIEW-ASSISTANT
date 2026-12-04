@@ -99,8 +99,7 @@ level = st.selectbox(
 
 # MODEL MAPPING
 models = {
-    "OPEN_AI_1": "openai/gpt-oss-20b",
-    "OPEN_AI_2": "openai/gpt-oss-120b",
+    "OPEN_AI": "openai/gpt-oss-20b",
     "QWEN_AI": "qwen/qwen3-32b"
 }
 
